@@ -1,0 +1,20 @@
+{
+  "name": "herbie_data",
+  "package": "herbie-data",
+  "version": "1.0.0",
+  "title": "مكتبة herbie_data — مكتبة herbie للغة APL للغة APL",
+  "description": "مكتبة herbie للغة APL. كلمات عربية للغة APL تلف حزمة herbie.",
+  "entry": "herbie_data_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "herbie-data"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "herbie_data"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-herbie_data"
+}
